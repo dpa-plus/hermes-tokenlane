@@ -1,0 +1,9 @@
+name: tokenlane
+kind: model-provider
+version: "0.1.0"
+description: "Tokenlane chat models with tool calling for business accounts."
+requires_env:
+  - name: TOKENLANE_API_KEY
+    description: Inference key from your Tokenlane business workspace
+    url: https://tokenlane.de/
+    secret: true
