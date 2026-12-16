@@ -3,16 +3,20 @@
 </p>
 
 <p align="center">
-  <a href="#install"><strong>Install</strong></a> &nbsp;·&nbsp; <a href="#choose-a-model"><strong>Model selection</strong></a> &nbsp;·&nbsp; <a href="#data-flow"><strong>Data flow</strong></a> &nbsp;·&nbsp; <a href="https://tokenlane.de/docs"><strong>Tokenlane docs</strong></a>
+  <a href="#install"><strong>Install</strong></a> &nbsp;·&nbsp; <a href="#choose-a-model"><strong>Model selection</strong></a> &nbsp;·&nbsp; <a href="#data-flow"><strong>Data flow</strong></a> &nbsp;·&nbsp; <a href="https://tokenlane.de/docs/guides/hermes-agent"><strong>Tokenlane docs</strong></a>
 </p>
 
 Use Tokenlane as a model provider in Hermes Agent. Discover chat models that support tools, then pin a specific version or follow an alias.
 
 ## Install
 
+Install the community provider from the [Hermes plugin catalog](https://github.com/NousResearch/hermes-agent/blob/main/plugin-catalog/tokenlane.yaml).
+
 ```sh
-hermes plugins install dpa-plus/hermes-tokenlane
+hermes plugins install tokenlane
 ```
+
+If your local catalog does not list Tokenlane yet, use `hermes plugins install dpa-plus/hermes-tokenlane` instead.
 
 1. Create a dedicated Tokenlane inference key with a spending limit.
 2. Restart Hermes, run `/model` and select **Tokenlane**. Enter the key at the credential prompt.
@@ -37,7 +41,7 @@ Hermes sends your key, chat context, tool definitions and results to `https://ap
 
 ## Uninstall
 
-Switch providers before running `hermes plugins uninstall tokenlane`. Revoke the key in Tokenlane when no longer needed.
+Switch providers before running `hermes plugins remove tokenlane`. Revoke the key in Tokenlane when no longer needed.
 
 ---
 
